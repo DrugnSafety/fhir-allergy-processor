@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+input/*.json
+output/*.json
+output/*.xlsx
+result/*.md
+result/*.json
+*.log
+
+# Sensitive data
+.env
+*.csv
+충북대*.json
+통합_테스트.json
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
